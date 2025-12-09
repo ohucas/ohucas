@@ -1,6 +1,6 @@
 # Opa! iaí 👋
 
-[cite_start]Meu nome é **Lucas Brito Lopes** [cite: 1] e sou **Graduado em Ciência da Computação** focado em **Cloud Computing** e **Desenvolvimento Frontend**.
+Meu nome é **Lucas Brito Lopes**  e sou **Graduado em Ciência da Computação** focado em **Cloud Computing** e **Desenvolvimento Frontend**.
 
 ---
 
